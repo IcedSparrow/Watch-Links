@@ -107,7 +107,7 @@ Obsługa preferencji systemowej:
 1. Sklonuj repozytorium:
 
 ```bash
-git clone https://github.com/TWOJ_LOGIN/TWOJE_REPO.git
+git clone https://github.com/IcedSparrow/Watch-Links.git
 ```
 
 2. Otwórz folder projektu.
